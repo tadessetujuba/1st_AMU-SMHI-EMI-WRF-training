@@ -7,7 +7,7 @@ Consequently, the agenda was designed to meet the needs of EMI experts by provid
 
 ## Overview
 
-*Training title: Weather Research and Forecasting (WRF) Model Training to Enhance Numerical Weather Prediction (NWP) at the Ethiopian Meteorology Institute (EMI)
+* Training title: Weather Research and Forecasting (WRF) Model Training to Enhance Numerical Weather Prediction (NWP) at the Ethiopian Meteorology Institute (EMI)
 * Training dates: from August Mon 25 – Fri 29, 2025
 * Training venue: Elilly International Hotel, Addis Ababa, Ethiopia
 The training is facilitated by Arba Minch University (AMU) and coordinated by the Swedish Meteorological and Hydrological Institute (SMHI) as part of the Joint Research Collaboration initiative of the Water and Climate Change Services for Africa, Ethiopia (WACCA‐E2) project. 
