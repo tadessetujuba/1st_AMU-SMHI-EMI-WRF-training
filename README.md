@@ -4,9 +4,10 @@ The collaborative workshop, held from 25 – 29 August, 2025, the collaboration 
 # Training activities and schedules
 
 ## Monday, August 25, 2025
+| Time | Activity |
 | :--- | :--- |
-* |9:00 – 9:15|	       |Registration of participants|
-* |9:15 – 9:30|	       |Opening remark (SMHI/EMI)|
+|* 9:00 – 9:15|	       |Registration of participants|
+|* 9:15 – 9:30|	       |Opening remark (SMHI/EMI)|
 * 9:30 – 9:45	       Welcome and introduction of participants
 * 9:45 – 10:00	     Introduction to the training
 * 10:00 – 10:15	     Group photo and coffee break
