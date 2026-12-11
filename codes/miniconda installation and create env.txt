@@ -1,0 +1,24 @@
+# Go to your window 
+# Search for anaconda prompt
+1. conda create --name wrf_python python=3.13
+2. conda activate wrf_python
+3. conda install pandas numpy matplotlib xarray netCDF4 wrf-python scipy scikit-learn xesmf
+
+# to install jupyter notebook
+4. conda activate wrf_python
+5. conda install jupyter ipykernel
+6. python -m ipykernel install --user --name=wrf_python --display-name "Python (wrf_python)"
+
+# To open jupyter notebook all times
+1. Search for anaconda prompt
+2. conda activate wrf_python
+3. jupyter notebook
+
+# If you want open jupyter from different directory rather than default directory
+1. go to anaconda prompt
+2. conda activate wrf_python
+3. one of the following
+jupyter notebook --notebook-dir=E:      # If you need E disk
+jupyter notebook --notebook-dir=C:      # If you need C disk
+jupyter notebook --notebook-dir=D:      # If you need D disk
+

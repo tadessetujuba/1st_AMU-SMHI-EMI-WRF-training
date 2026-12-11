@@ -1,0 +1,103 @@
+#===================================================================>
+
+# Installation of anaconda or miniconda
+
+1. Verify Conda Installation
+# First, check if Conda is installed by running:
+
+> which conda
+
+# If Conda is installed, this command will return the path to the Conda executable. If it doesn’t, you’ll need to install Conda.
+
+2. Install Conda (if missing)
+
+# If Conda is not installed, download and install Miniconda (a minimal version of Anaconda):
+
+> wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+
+> bash Miniconda3-latest-Linux-x86_64.sh
+
+# Follow the installation prompts, and be sure to add Conda to your PATH when prompted.
+
+# Add Conda to PATH
+
+# If Conda is installed but not in your PATH, add it manually. Add the following line to your .bashrc (or .bash_profile depending on your system):
+
+edit .bashrc
+
+> nano ~/.bashrc
+. /root/miniconda3/etc/profile.d/conda.sh
+
+> source ~/.bashrc
+
+> conda -V
+
+#===================================================================>
+
+# Create a conda environment and install NCL
+
+# We recommend that you install NCL under a conda environment, which will be called ncl_stable in the examples below. You can call it whatever you want.
+
+From a UNIX terminal window in sh/bash mode, type:
+
+> conda create -n ncl_stable -c conda-forge ncl
+source activate ncl_stable
+
+> conda activate ncl_stable
+
+After following these steps, Conda should be accessible, and you should be able to activate your ncl_stable.
+
+You will need to run the "source activate ncl_stable" command every time you log out and log back in.
+
+#===================================================================>
+
+Installing a NCL 'development' version
+Occasionally we provide a development version of NCL that provides bug fixes and/or new functionality that you can't get from the current version. We don't currently have an NCL development version available, but check back here later.
+
+
+Test NCL
+From a UNIX terminal window, type:
+
+
+> ncl -V
+> ncl $NCARG_ROOT/lib/ncarg/nclex/gsun/gsun02n.ncl
+> ncl $NCARG_ROOT/lib/ncarg/nclex/nug/NUG_multi_timeseries.ncl
+
+The first command should echo "6.6.2".
+The second command should pop up an "x11" window with a simple line contour plot. Click on this window to advance to the next plot (there are five plots total). If the x11 windows don't come up, then something may be wrong with your DISPLAY environment variable. See the install from binary instruction page for details about setting DISPLAY.
+
+# If we want to add other environment in conda
+> conda create -n ncl_env
+
+
+
+
+
+conda create -n wrf_data -c conda-forge python=3.13 xarray netcdf4 h5py h5netcdf cdo dask
+
+
+conda activate wrf_data
+
+conda install -c conda-forge scipy
+conda install -c conda-forge xesmf
+conda install -c conda-forge scikit-learn
+
+pip install scikit-learn   # from notebook
+pip install wrf-python
+pip install cartopy
+
+conda install -c conda-forge matplotlib
+
+# to install jupyter from wsl
+conda activate wrf_data
+conda install -c conda-forge notebook=7 ipykernel
+jupyter notebook --no-browser --port=8888 --allow-root
+
+To access the server, open this file in a browser:
+        file:///root/.local/share/jupyter/runtime/jpserver-1351-open.html
+    Or copy and paste one of these URLs:
+        http://localhost:8888/tree?token=091701076663e33cd8437d08548929649d95ced62571457d
+        http://127.0.0.1:8888/tree?token=091701076663e33cd8437d08548929649d95ced62571457d
+
+
+
